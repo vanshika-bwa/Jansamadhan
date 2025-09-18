@@ -1,73 +1,49 @@
-# Welcome to your Lovable project
+Jansamadhan
+Overview
 
-## Project info
+Jansamadhan is a crowdsourced civic issue reporting and resolution platform designed to bridge the communication gap between citizens and municipal authorities. It allows citizens to report real-time civic issues such as potholes, garbage, and malfunctioning streetlights, and enables administrators to track, assign, and resolve these issues efficiently through a centralized dashboard.
 
-**URL**: https://lovable.dev/projects/1f2782f6-2612-406d-a3c6-4eb2a519d3e1
+Problem Statement
 
-## How can I edit this code?
+Local governments often struggle to promptly identify, prioritize, and resolve everyday civic issues due to the lack of effective real-time reporting systems. Citizens encounter these issues daily but have no structured way to report them, leading to delays and unaccountability.
 
-There are several ways of editing your application.
+Solution
 
-**Use Lovable**
+Jansamadhan provides a mobile-first web platform where citizens can submit issues with location and photos, and track their status. Administrators can view all complaints, assign them to workers, and update their resolution progress. This system encourages civic engagement, reduces duplicate reports, and improves municipal response times.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/1f2782f6-2612-406d-a3c6-4eb2a519d3e1) and start prompting.
+Key Features
+Citizen Side
 
-Changes made via Lovable will be committed automatically to this repo.
+Register/login using email or phone number with password.
 
-**Use your preferred IDE**
+Submit complaints with:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Live camera photo capture (no gallery upload)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Automatic location detection (HTML Geolocation API)
 
-Follow these steps:
+Category selection (Pothole, Garbage, Streetlight, etc.)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Description text
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Prevent duplicate complaints using geolocation proximity check ($near query in MongoDB).
 
-# Step 3: Install the necessary dependencies.
-npm i
+Upvote nearby existing complaints instead of creating new ones.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+View all complaints on an interactive map with category filters and status-based colors.
 
-**Edit a file directly in GitHub**
+Track complaint status: Pending, Assigned, In Progress, Resolved.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Get real-time notifications when complaint status changes.
 
-**Use GitHub Codespaces**
+Admin Side
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Login only with pre-registered worker accounts (workerID + password).
 
-## What technologies are used for this project?
+View all complaints with filters by category, location/ward, and status.
 
-This project is built with:
+Assign complaints to workers based on expertise.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Update complaint status and set estimated resolution time.
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/1f2782f6-2612-406d-a3c6-4eb2a519d3e1) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Monitor system performance with analytics dashboard (complaints by category, average resolution time, active workers).
